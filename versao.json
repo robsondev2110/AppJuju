@@ -1,0 +1,19 @@
+{
+ "v": "20261223f",
+ "n": "1.4",
+ "nota": "Quadro sem fim e figurinhas animadas",
+ "arquivos": [
+  "./",
+  "app.webmanifest",
+  "fontes/lexend-400.woff2",
+  "fontes/lexend-500.woff2",
+  "fontes/lexend-600.woff2",
+  "fontes/lexend-700.woff2",
+  "icones/icone-180.png",
+  "icones/icone-192.png",
+  "icones/icone-512.png",
+  "lib/htm.js",
+  "lib/react-dom.js",
+  "lib/react.js"
+ ]
+}

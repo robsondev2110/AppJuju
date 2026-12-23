@@ -1,0 +1,8 @@
+MEU MUNDO - versão para instalar no iPhone
+
+Esta pasta é o app completo. Ela precisa ficar num endereço https
+(por exemplo, GitHub Pages) para o iPhone poder instalar.
+Aqui não há nenhuma foto, voz ou dado da criança: tudo isso fica só no telefone.
+
+1. Publique TODOS os ficheiros desta pasta, sem mudar os nomes.
+2. No iPhone, abra o endereço no Safari e siga os passos da tela.
